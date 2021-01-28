@@ -1,0 +1,37 @@
+# Coin
+
+``` swift
+public struct Coin: Codable
+```
+
+## Inheritance
+
+`Codable`, `Comparable`
+
+## Initializers
+
+### `init(denomination:amount:)`
+
+``` swift
+public init(denomination: String, amount: UInt)
+```
+
+### `init(from:)`
+
+``` swift
+public init(from decoder: Decoder) throws
+```
+
+## Methods
+
+### `encode(to:)`
+
+``` swift
+public func encode(to encoder: Encoder) throws
+```
+
+### `<(lhs:rhs:)`
+
+``` swift
+public static func <(lhs: Coin, rhs: Coin) -> Bool
+```
