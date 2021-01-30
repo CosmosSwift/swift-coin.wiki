@@ -10,6 +10,12 @@ public class Ed25519PrivateKey: PrivateKey
 
 ## Initializers
 
+### `init(data:)`
+
+``` swift
+public init(data: Data) throws
+```
+
 ### `init(from:)`
 
 ``` swift

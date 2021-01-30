@@ -28,6 +28,12 @@ let codec
 public func mustMarshalJSON<T: Encodable>(value: T) -> Data
 ```
 
+### `marshalBinaryLengthPrefixed(value:)`
+
+``` swift
+public func marshalBinaryLengthPrefixed<T: Encodable>(value: T) throws -> Data
+```
+
 ### `mustMarshalBinaryLengthPrefixed(value:)`
 
 ``` swift
