@@ -9,7 +9,7 @@ public protocol Commiter
 ### commit()
 
 ``` swift
-func commit() -> CommitID
+func commit() throws -> CommitID
 ```
 
 ### lastCommitID
