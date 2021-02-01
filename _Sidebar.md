@@ -14,6 +14,7 @@
   - [AuthGenesisState](./AuthGenesisState)
   - [AuthKeys](./AuthKeys)
   - [AuthParameters](./AuthParameters)
+  - [BIP39](./BIP39)
   - [BankAppModule](./BankAppModule)
   - [BankAppModuleBasic](./BankAppModuleBasic)
   - [BankGenesisState](./BankGenesisState)

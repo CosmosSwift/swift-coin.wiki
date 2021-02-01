@@ -1,6 +1,7 @@
 # Types
 
   - [NameServiceApp](./NameServiceApp)
+  - [BIP39](./BIP39)
   - [Bech32](./Bech32):
     Bech32 checksum implementation
   - [Bech32.CodingError](./Bech32_CodingError)
