@@ -66,6 +66,9 @@
   - [AuthAppModuleBasic](./AuthAppModuleBasic)
   - [AuthAppModule](./AuthAppModule)
   - [Auth](./Auth)
+  - [AuthClientOptions](./AuthClientOptions)
+  - [AuthClientOptions.OutputFormat](./AuthClientOptions_OutputFormat)
+  - [GetAccountCommand](./GetAccountCommand)
   - [AccountKeeper](./AccountKeeper)
   - [BaseAccount](./BaseAccount)
   - [AuthGenesisState](./AuthGenesisState)
@@ -116,9 +119,6 @@
   - [SupplyAppModule](./SupplyAppModule)
   - [InMemoryDatabase](./InMemoryDatabase)
   - [PrefixDatabase](./PrefixDatabase)
-  - [ImmutableTree](./ImmutableTree)
-  - [MutableTree](./MutableTree)
-  - [ProofRange](./ProofRange)
   - [JSON](./JSON)
   - [NameServiceKeeper](./NameServiceKeeper)
   - [NameServiceAppModuleBasic](./NameServiceAppModuleBasic)
@@ -151,6 +151,8 @@
   - [AppStateMetatype](./AppStateMetatype)
   - [GenesisValidator](./GenesisValidator)
   - [GenesisDocument](./GenesisDocument)
+  - [KeysOptions](./KeysOptions)
+  - [QueryCommand](./QueryCommand)
 
 # Protocols
 

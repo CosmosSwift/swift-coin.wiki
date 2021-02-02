@@ -6,7 +6,7 @@ public struct AccountAddress: Equatable, Address
 
 ## Inheritance
 
-[`Address`](./Address), `Equatable`
+[`Address`](./Address), `Equatable`, `ExpressibleByArgument`
 
 ## Initializers
 
@@ -32,6 +32,12 @@ public init(hexEncoded: String) throws
 
 ``` swift
 public init(bech32Encoded: String) throws
+```
+
+### `init?(argument:)`
+
+``` swift
+public init?(argument: String)
 ```
 
 ## Properties

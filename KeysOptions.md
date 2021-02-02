@@ -6,7 +6,7 @@ public struct KeysOptions: ParsableArguments
 
 ## Inheritance
 
-`ParsableArguments`
+`ParsableArguments`, `ParsableArguments`
 
 ## Initializers
 
@@ -16,7 +16,19 @@ public struct KeysOptions: ParsableArguments
 public init()
 ```
 
+### `init()`
+
+``` swift
+public init()
+```
+
 ## Properties
+
+### `keyringBackend`
+
+``` swift
+var keyringBackend: KeyringBacked = .os
+```
 
 ### `keyringBackend`
 
