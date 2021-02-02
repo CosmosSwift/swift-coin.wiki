@@ -2,6 +2,10 @@
 
   - [NameServiceApp](./NameServiceApp)
   - [BIP39](./BIP39)
+  - [Bcrypt](./Bcrypt)
+  - [Bcrypt.Algorithm](./Bcrypt_Algorithm):
+    Specific BCrypt algorithm.
+  - [BcryptError](./BcryptError)
   - [Bech32](./Bech32):
     Bech32 checksum implementation
   - [Bech32.CodingError](./Bech32_CodingError)
@@ -122,6 +126,7 @@
   - [GenesisState](./GenesisState)
   - [NameServiceKeys](./NameServiceKeys)
   - [Configuration](./Configuration)
+  - [Armor](./Armor)
   - [Crypto](./Crypto)
   - [PublicKey](./PublicKey)
   - [PrivateKey](./PrivateKey)
