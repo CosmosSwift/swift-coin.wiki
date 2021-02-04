@@ -30,12 +30,6 @@ var defaultHome: String!
 var codec: Codec!
 ```
 
-### `moduleBasicManager`
-
-``` swift
-var moduleBasicManager: BasicManager!
-```
-
 ### `configuration`
 
 ``` swift

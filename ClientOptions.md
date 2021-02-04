@@ -18,8 +18,20 @@ public init()
 
 ## Properties
 
+### `defaultHome`
+
+``` swift
+var defaultHome: String = ""
+```
+
 ### `output`
 
 ``` swift
 var output: OutputFormat = .text
+```
+
+### `home`
+
+``` swift
+var home: String = Self.defaultHome
 ```
