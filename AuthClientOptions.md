@@ -27,7 +27,7 @@ var output: OutputFormat = .text
 ### `node`
 
 ``` swift
-var node: String = "tcp://localhost:26657"
+var node: NodeURL = NodeURL(argument: "tcp://localhost:26657")!
 ```
 
 ### `height`

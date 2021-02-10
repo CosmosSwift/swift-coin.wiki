@@ -98,6 +98,8 @@
   - [NameServiceKeys](./NameServiceKeys)
   - [NodeKey](./NodeKey)
   - [NodeStorageDBWrapper](./NodeStorageDBWrapper)
+  - [NodeURL](./NodeURL)
+  - [NodeURL.URLScheme](./NodeURL.URLScheme)
   - [OperationMessage](./OperationMessage)
   - [Output](./Output)
   - [OutputStream](./OutputStream)

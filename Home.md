@@ -66,6 +66,8 @@
   - [AuthAppModuleBasic](./AuthAppModuleBasic)
   - [AuthAppModule](./AuthAppModule)
   - [Auth](./Auth)
+  - [NodeURL](./NodeURL)
+  - [NodeURL.URLScheme](./NodeURL_URLScheme)
   - [AuthClientOptions](./AuthClientOptions)
   - [AuthClientOptions.OutputFormat](./AuthClientOptions_OutputFormat)
   - [GetAccountCommand](./GetAccountCommand)
