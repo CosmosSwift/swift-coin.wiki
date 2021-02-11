@@ -69,6 +69,7 @@
   - [AuthAppModuleBasic](./AuthAppModuleBasic)
   - [AuthAppModule](./AuthAppModule)
   - [Auth](./Auth)
+  - [GetAccount](./GetAccount)
   - [AccountKeeper](./AccountKeeper)
   - [BaseAccount](./BaseAccount)
   - [AuthGenesisState](./AuthGenesisState)

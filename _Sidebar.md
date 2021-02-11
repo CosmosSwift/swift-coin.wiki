@@ -70,6 +70,7 @@
   - [GenesisDocument](./GenesisDocument)
   - [GenesisState](./GenesisState)
   - [GenesisValidator](./GenesisValidator)
+  - [GetAccount](./GetAccount)
   - [Hash](./Hash)
   - [HexadecimalData](./HexadecimalData)
   - [IAVLIterator](./IAVLIterator)
