@@ -19,7 +19,7 @@ let height: String
 ### `round`
 
 ``` swift
-let round: UInt
+let round: String
 ```
 
 ### `step`
