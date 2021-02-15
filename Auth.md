@@ -6,6 +6,12 @@ public enum Auth
 
 ## Methods
 
+### `defaultTransactionDecoder(codec:)`
+
+``` swift
+public static func defaultTransactionDecoder(codec: Codec) -> TransactionDecoder
+```
+
 ### `anteHandler(accountKeeper:supplyKeeper:signatureVerificationGasConsumer:)`
 
 ``` swift
@@ -16,10 +22,4 @@ public static func anteHandler(accountKeeper: AccountKeeper, supplyKeeper: Suppl
 
 ``` swift
 public static func defaultSignatureVerificationGasConsumer(gasMeter: GasMeter, signatue: Data, publicKey: PublicKey, parameters: AuthParameters) throws
-```
-
-### `defaultTransactionDecoder(codec:)`
-
-``` swift
-public static func defaultTransactionDecoder(codec: Codec) -> TransactionDecoder
 ```

@@ -1,6 +1,7 @@
 <details>
 <summary>Types</summary>
 
+  - [Account](./Account)
   - [AccountAddress](./AccountAddress)
   - [AccountKeeper](./AccountKeeper)
   - [AddKeyCommand](./AddKeyCommand)
@@ -9,6 +10,8 @@
   - [AppStateMetatype](./AppStateMetatype)
   - [Armor](./Armor)
   - [Attribute](./Attribute)
+  - [AttributeKey](./AttributeKey)
+  - [AttributeValue](./AttributeValue)
   - [Auth](./Auth)
   - [AuthAppModule](./AuthAppModule)
   - [AuthAppModuleBasic](./AuthAppModuleBasic)
@@ -34,6 +37,7 @@
   - [Bech32](./Bech32)
   - [Bech32.CodingError](./Bech32.CodingError)
   - [Bech32Prefix](./Bech32Prefix)
+  - [BondStatus](./BondStatus)
   - [ClientOptions](./ClientOptions)
   - [ClientOptions.OutputFormat](./ClientOptions.OutputFormat)
   - [Codec](./Codec)
@@ -52,6 +56,7 @@
   - [Ed25519PublicKey](./Ed25519PublicKey)
   - [Error](./Error)
   - [EventManager](./EventManager)
+  - [EventType](./EventType)
   - [Executor](./Executor)
   - [FilePath](./FilePath)
   - [FilePrivateValidator](./FilePrivateValidator)
@@ -61,6 +66,8 @@
   - [Flags](./Flags)
   - [Flags.NodeURL](./Flags.NodeURL)
   - [Flags.NodeURL.URLScheme](./Flags.NodeURL.URLScheme)
+  - [Flags.QueryFlags](./Flags.QueryFlags)
+  - [Flags.QueryFlags.OutputFormat](./Flags.QueryFlags.OutputFormat)
   - [FutureOperation](./FutureOperation)
   - [GenUtilAppModule](./GenUtilAppModule)
   - [GenUtilAppModuleBasic](./GenUtilAppModuleBasic)
@@ -114,15 +121,17 @@
   - [PrivateKey](./PrivateKey)
   - [PublicKey](./PublicKey)
   - [QueryCommand](./QueryCommand)
+  - [QueryTransaction](./QueryTransaction)
+  - [QueryTransactionsByEvents](./QueryTransactionsByEvents)
   - [Random](./Random)
   - [RandomNumber](./RandomNumber)
   - [Request](./Request)
+  - [Rest](./Rest)
   - [Result](./Result)
   - [SegwitAddrCoder](./SegwitAddrCoder)
   - [SegwitAddrCoder.CoderError](./SegwitAddrCoder.CoderError)
   - [ServerContext](./ServerContext)
   - [ServerOptions](./ServerOptions)
-  - [SimulationAccount](./SimulationAccount)
   - [SimulationManager](./SimulationManager)
   - [StakingAppModule](./StakingAppModule)
   - [StakingAppModuleBasic](./StakingAppModuleBasic)
@@ -156,6 +165,7 @@
 
   - [Account](./Account)
   - [Address](./Address)
+  - [AnteDecorator](./AnteDecorator)
   - [App](./App)
   - [AppModule](./AppModule)
   - [AppModuleBasic](./AppModuleBasic)
@@ -182,6 +192,7 @@
   - [Meta](./Meta)
   - [MultiStore](./MultiStore)
   - [MultiStorePersistentCache](./MultiStorePersistentCache)
+  - [ParameterSet](./ParameterSet)
   - [ProtocolCodable](./ProtocolCodable)
   - [QueryRouter](./QueryRouter)
   - [Router](./Router)
@@ -239,11 +250,24 @@
 </details>
 
 <details>
+<summary>Global Variables</summary>
+
+  - [defaultBondDenomination](./defaultBondDenomination)
+  - [validatorUpdateDelay](./validatorUpdateDelay)
+
+</details>
+
+<details>
 <summary>Global Functions</summary>
 
+  - [chainAnteDecorators(\_:)](./chainAnteDecorators\(_:\))
+  - [formatDateData(date:)](./formatDateData\(date:\))
+  - [formatInvariant(module:name:message:)](./formatInvariant\(module:name:message:\))
   - [isKeyInDomain(key:start:end:)](./isKeyInDomain\(key:start:end:\))
   - [mustSortJSON(data:)](./mustSortJSON\(data:\))
+  - [paginate(count:page:limit:definitiveLimit:)](./paginate\(count:page:limit:definitiveLimit:\))
   - [protoBaseAccount()](./protoBaseAccount\(\))
   - [sortJSON(data:)](./sortJSON\(data:\))
+  - [tokensToConsensusPower(tokens:)](./tokensToConsensusPower\(tokens:\))
 
 </details>

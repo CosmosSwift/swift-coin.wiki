@@ -9,6 +9,12 @@ public final class Request
 
 ## Properties
 
+### `header`
+
+``` swift
+var header: Header
+```
+
 ### `eventManager`
 
 ``` swift

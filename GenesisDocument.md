@@ -44,12 +44,6 @@ var appState: AppState?
 
 ## Methods
 
-### `exportGenesisFile(atPath:)`
-
-``` swift
-mutating public func exportGenesisFile(atPath genesisFilePath: String) throws
-```
-
 ### `save(atFilePath:)`
 
 ``` swift
@@ -60,4 +54,10 @@ public func save(atFilePath path: String) throws
 
 ``` swift
 public mutating func validateAndComplete() throws
+```
+
+### `exportGenesisFile(atPath:)`
+
+``` swift
+mutating public func exportGenesisFile(atPath genesisFilePath: String) throws
 ```

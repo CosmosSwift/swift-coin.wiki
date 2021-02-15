@@ -30,6 +30,12 @@ public init(from decoder: Decoder) throws
 public func encode(to encoder: Encoder) throws
 ```
 
+### `+(lhs:rhs:)`
+
+``` swift
+public static func +(lhs: Coin, rhs: Coin) -> Coin
+```
+
 ### `<(lhs:rhs:)`
 
 ``` swift

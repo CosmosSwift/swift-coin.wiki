@@ -20,7 +20,19 @@ public init()
 let codec
 ```
 
+### `bankCodec`
+
+``` swift
+let bankCodec
+```
+
 ## Methods
+
+### `marshalJSON(value:)`
+
+``` swift
+public func marshalJSON<T: Encodable>(value: T) throws -> Data
+```
 
 ### `mustMarshalJSON(value:)`
 
@@ -38,6 +50,12 @@ public func marshalBinaryLengthPrefixed<T: Encodable>(value: T) throws -> Data
 
 ``` swift
 public func mustMarshalBinaryLengthPrefixed<T: Encodable>(value: T) -> Data
+```
+
+### `marshalBinaryBare(value:)`
+
+``` swift
+public func marshalBinaryBare<T: Encodable>(value: T) throws -> Data
 ```
 
 ### `unmarshalBinaryLengthPrefixed(data:)`

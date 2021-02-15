@@ -15,3 +15,23 @@ public struct NodeURL: ExpressibleByArgument
 ``` swift
 public init?(argument: String)
 ```
+
+## Properties
+
+### `scheme`
+
+``` swift
+let scheme: URLScheme
+```
+
+### `host`
+
+``` swift
+let host: String
+```
+
+### `port`
+
+``` swift
+let port: Int
+```

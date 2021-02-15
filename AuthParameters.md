@@ -6,4 +6,12 @@ public struct AuthParameters: ParameterSet, Codable
 
 ## Inheritance
 
-`Codable`, `ParameterSet`
+`Codable`, [`ParameterSet`](./ParameterSet)
+
+## Properties
+
+### `parameterSetPairs`
+
+``` swift
+var parameterSetPairs: ParameterSetPairs
+```
