@@ -85,7 +85,7 @@ public func commit() -> ResponseCommit
 ### `query(request:)`
 
 ``` swift
-public func query(request: RequestQuery) -> ResponseQuery
+public func query(request: RequestQuery<Data>) -> ResponseQuery<Data>
 ```
 
 ### `listSnapshots()`

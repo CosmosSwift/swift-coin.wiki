@@ -1,5 +1,5 @@
 # PeerFilter
 
 ``` swift
-public typealias PeerFilter = (_ info: String) -> ResponseQuery
+public typealias PeerFilter = (_ info: String) -> ResponseQuery<Data>
 ```

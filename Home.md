@@ -29,6 +29,7 @@
   - [StandardErrorOutputStream](./StandardErrorOutputStream)
   - [KeysOptions](./KeysOptions)
   - [KeysCommand](./KeysCommand)
+  - [ABCIRESTClient](./ABCIRESTClient)
   - [Codec](./Codec)
   - [KeyringBacked](./KeyringBacked)
   - [RandomNumber](./RandomNumber)

@@ -1,5 +1,5 @@
 # Event
 
 ``` swift
-public typealias Event = ABCI.Event
+public typealias Event = ABCIMessages.Event
 ```
