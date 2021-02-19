@@ -13,7 +13,7 @@ public struct SupplyGenesisState: Codable, AppState
 ### `init(supply:)`
 
 ``` swift
-public init(supply: Coins)
+public init(supply: [Coin])
 ```
 
 ### `init(default:)`
@@ -33,5 +33,5 @@ var metatype: String
 ### `supply`
 
 ``` swift
-var supply: Coins
+var supply: [Coin]
 ```

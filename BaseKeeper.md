@@ -29,13 +29,13 @@ public func initGenesis(request: Request, state: BankGenesisState)
 ### `delegateCoins(request:delegatorAddress:moduleAccountAddress:amount:)`
 
 ``` swift
-public func delegateCoins(request: Request, delegatorAddress: AccountAddress, moduleAccountAddress: AccountAddress, amount: Coins) throws
+public func delegateCoins(request: Request, delegatorAddress: AccountAddress, moduleAccountAddress: AccountAddress, amount: [Coin]) throws
 ```
 
 ### `undelegateCoins(request:moduleAccountAddress:delegatorAddress:amount:)`
 
 ``` swift
-public func undelegateCoins(request: Request, moduleAccountAddress: AccountAddress, delegatorAddress: AccountAddress, amount: Coins) throws
+public func undelegateCoins(request: Request, moduleAccountAddress: AccountAddress, delegatorAddress: AccountAddress, amount: [Coin]) throws
 ```
 
 ### `inputOutputCoins(request:inputs:outputs:)`
@@ -47,25 +47,25 @@ public func inputOutputCoins(request: Request, inputs: [Input], outputs: [Output
 ### `sendCoins(request:fromAddress:toAddress:amount:)`
 
 ``` swift
-public func sendCoins(request: Request, fromAddress: AccountAddress, toAddress: AccountAddress, amount: Coins) throws
+public func sendCoins(request: Request, fromAddress: AccountAddress, toAddress: AccountAddress, amount: [Coin]) throws
 ```
 
 ### `subtractCoins(requet:address:amount:)`
 
 ``` swift
-public func subtractCoins(requet: Request, address: AccountAddress, amount: Coins) throws -> Coins
+public func subtractCoins(requet: Request, address: AccountAddress, amount: [Coin]) throws -> [Coin]
 ```
 
 ### `addCoins(request:address:amount:)`
 
 ``` swift
-@discardableResult public func addCoins(request: Request, address: AccountAddress, amount: Coins) throws -> Coins
+@discardableResult public func addCoins(request: Request, address: AccountAddress, amount: [Coin]) throws -> [Coin]
 ```
 
 ### `setCoins(request:address:amount:)`
 
 ``` swift
-public func setCoins(request: Request, address: AccountAddress, amount: Coins) throws
+public func setCoins(request: Request, address: AccountAddress, amount: [Coin]) throws
 ```
 
 ### `isSendEnabled(request:)`
@@ -89,11 +89,11 @@ public func isBlacklisted(address: AccountAddress) -> Bool
 ### `coins(request:address:)`
 
 ``` swift
-public func coins(request: Request, address: AccountAddress) -> Coins?
+public func coins(request: Request, address: AccountAddress) -> [Coin]?
 ```
 
 ### `hasCoins(request:address:amount:)`
 
 ``` swift
-public func hasCoins(request: Request, address: AccountAddress, amount: Coins) -> Bool
+public func hasCoins(request: Request, address: AccountAddress, amount: [Coin]) -> Bool
 ```

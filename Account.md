@@ -77,17 +77,17 @@ mutating func set(sequence: UInt64) throws
 ### coins
 
 ``` swift
-var coins: Coins
+var coins: [Coin]
 ```
 
 ### set(coins:​)
 
 ``` swift
-mutating func set(coins: Coins) throws
+mutating func set(coins: [Coin]) throws
 ```
 
 ### spendableCoins(blockTime:​)
 
 ``` swift
-func spendableCoins(blockTime: TimeInterval) -> Coins
+func spendableCoins(blockTime: TimeInterval) -> [Coin]
 ```

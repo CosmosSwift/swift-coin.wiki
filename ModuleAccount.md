@@ -39,7 +39,7 @@ var address: AccountAddress
 ### `coins`
 
 ``` swift
-var coins: Coins
+var coins: [Coin]
 ```
 
 ### `publicKey`
@@ -101,7 +101,7 @@ public mutating func set(sequence: UInt64) throws
 ### `set(coins:)`
 
 ``` swift
-public mutating func set(coins: Coins) throws
+public mutating func set(coins: [Coin]) throws
 ```
 
 ### `validate()`
@@ -113,7 +113,7 @@ public func validate() throws
 ### `spendableCoins(blockTime:)`
 
 ``` swift
-public func spendableCoins(blockTime: TimeInterval) -> Coins
+public func spendableCoins(blockTime: TimeInterval) -> [Coin]
 ```
 
 ### `moduleAddress(name:)`
