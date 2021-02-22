@@ -60,7 +60,6 @@
   - [Configuration](./Configuration)
   - [Configuration.Bech32AddressPrefixKeys](./Configuration_Bech32AddressPrefixKeys)
   - [DecimalCoin](./DecimalCoin)
-  - [DecimalCoins](./DecimalCoins)
   - [Error](./Error)
   - [CosmosError](./CosmosError)
   - [EventManager](./EventManager)

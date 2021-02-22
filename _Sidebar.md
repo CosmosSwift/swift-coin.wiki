@@ -54,7 +54,6 @@
   - [Data.HexEncodingOptions](./Data.HexEncodingOptions)
   - [DebugCommand](./DebugCommand)
   - [DecimalCoin](./DecimalCoin)
-  - [DecimalCoins](./DecimalCoins)
   - [DeleteName](./DeleteName)
   - [Ed25519PrivateKey](./Ed25519PrivateKey)
   - [Ed25519PublicKey](./Ed25519PublicKey)
