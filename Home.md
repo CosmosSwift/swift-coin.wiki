@@ -133,6 +133,7 @@
   - [AuthGenesisState](./AuthGenesisState)
   - [AuthKeys](./AuthKeys)
   - [AuthParameters](./AuthParameters)
+  - [TransactionBuilder](./TransactionBuilder)
   - [BankAppModuleBasic](./BankAppModuleBasic)
   - [BankAppModule](./BankAppModule)
   - [SendTransaction](./SendTransaction)

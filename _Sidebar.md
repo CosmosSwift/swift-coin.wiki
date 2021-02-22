@@ -170,6 +170,7 @@
   - [SupplyPermissions](./SupplyPermissions)
   - [TestHasher](./TestHasher)
   - [TestWire](./TestWire)
+  - [TransactionBuilder](./TransactionBuilder)
   - [TransactionCommand](./TransactionCommand)
   - [TransactionNameserviceCommand](./TransactionNameserviceCommand)
   - [TransientStoreKey](./TransientStoreKey)
