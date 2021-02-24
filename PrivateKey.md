@@ -1,31 +1,35 @@
 # PrivateKey
 
 ``` swift
-public class PrivateKey: Codable, Equatable
+public protocol PrivateKey: ProtocolCodable
 ```
 
 ## Inheritance
 
-`Codable`, `Equatable`
+[`ProtocolCodable`](./ProtocolCodable)
 
-## Properties
+## Requirements
 
-### `publicKey`
+### data
+
+``` swift
+var data: Data
+```
+
+### publicKey
 
 ``` swift
 var publicKey: PublicKey
 ```
 
-## Methods
-
-### `sign(message:)`
+### sign(message:​)
 
 ``` swift
-public func sign(message: Data) throws -> Data
+func sign(message: Data) throws -> Data
 ```
 
-### `==(lhs:rhs:)`
+### equals(privateKey:​)
 
 ``` swift
-public static func ==(lhs: PrivateKey, rhs: PrivateKey) -> Bool
+func equals(privateKey: PrivateKey) -> Bool
 ```

@@ -27,11 +27,11 @@ public init()
 ### `keyringBackend`
 
 ``` swift
-var keyringBackend: KeyringBacked = .os
+var keyringBackend: KeyringBackend = .os
 ```
 
 ### `keyringBackend`
 
 ``` swift
-var keyringBackend: KeyringBacked = .os
+var keyringBackend: KeyringBackend = .os
 ```

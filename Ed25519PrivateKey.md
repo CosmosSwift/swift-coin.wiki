@@ -1,7 +1,7 @@
 # Ed25519PrivateKey
 
 ``` swift
-public class Ed25519PrivateKey: PrivateKey
+public struct Ed25519PrivateKey: PrivateKey
 ```
 
 ## Inheritance
@@ -19,10 +19,22 @@ public init(data: Data) throws
 ### `init(from:)`
 
 ``` swift
-public required convenience init(from decoder: Decoder) throws
+public init(from decoder: Decoder) throws
 ```
 
 ## Properties
+
+### `metaType`
+
+``` swift
+var metaType: MetaType
+```
+
+### `data`
+
+``` swift
+var data: Data
+```
 
 ### `publicKey`
 
@@ -35,11 +47,11 @@ var publicKey: PublicKey
 ### `encode(to:)`
 
 ``` swift
-public override func encode(to encoder: Encoder) throws
+public func encode(to encoder: Encoder) throws
 ```
 
 ### `sign(message:)`
 
 ``` swift
-override public func sign(message: Data) throws -> Data
+public func sign(message: Data) throws -> Data
 ```

@@ -1,31 +1,35 @@
 # PublicKey
 
 ``` swift
-public class PublicKey: Codable, Equatable
+public protocol PublicKey: ProtocolCodable
 ```
 
 ## Inheritance
 
-`Codable`, `Equatable`
+[`ProtocolCodable`](./ProtocolCodable)
 
-## Properties
+## Requirements
 
-### `address`
+### address
 
 ``` swift
 var address: Address
 ```
 
-## Methods
-
-### `verify(message:signature:)`
+### data
 
 ``` swift
-public func verify(message: Data, signature: Data) -> Bool
+var data: Data
 ```
 
-### `==(lhs:rhs:)`
+### verify(message:​signature:​)
 
 ``` swift
-public static func ==(lhs: PublicKey, rhs: PublicKey) -> Bool
+func verify(message: Data, signature: Data) -> Bool
+```
+
+### equals(publicKey:​)
+
+``` swift
+func equals(publicKey: PublicKey) -> Bool
 ```
