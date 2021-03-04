@@ -1,7 +1,6 @@
 <details>
 <summary>Types</summary>
 
-  - [ABCIRESTClient](./ABCIRESTClient)
   - [Account](./Account)
   - [AccountAddress](./AccountAddress)
   - [AccountKeeper](./AccountKeeper)

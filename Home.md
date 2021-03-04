@@ -36,7 +36,6 @@
   - [StandardErrorOutputStream](./StandardErrorOutputStream)
   - [KeysOptions](./KeysOptions)
   - [KeysCommand](./KeysCommand)
-  - [ABCIRESTClient](./ABCIRESTClient)
   - [Codec](./Codec)
   - [BIP44Params](./BIP44Params)
   - [Language](./Language)
