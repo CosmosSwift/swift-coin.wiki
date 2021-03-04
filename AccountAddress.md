@@ -10,6 +10,12 @@ public struct AccountAddress: Equatable, Address
 
 ## Initializers
 
+### `init?(argument:)`
+
+``` swift
+public init?(argument: String)
+```
+
 ### `init(data:)`
 
 ``` swift
@@ -32,12 +38,6 @@ public init(hexEncoded: String) throws
 
 ``` swift
 public init(bech32Encoded: String) throws
-```
-
-### `init?(argument:)`
-
-``` swift
-public init?(argument: String)
 ```
 
 ## Properties

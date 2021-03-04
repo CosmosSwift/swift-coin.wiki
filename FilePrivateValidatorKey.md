@@ -10,6 +10,12 @@ public struct FilePrivateValidatorKey: Codable
 
 ## Initializers
 
+### `init(from:)`
+
+``` swift
+public init(from decoder: Decoder) throws
+```
+
 ### `init(privateKey:)`
 
 ``` swift
@@ -27,11 +33,19 @@ let address: Address
 ### `publicKey`
 
 ``` swift
-let publicKey: Ed25519PublicKey
+let publicKey: PublicKey
 ```
 
 ### `privateKey`
 
 ``` swift
-let privateKey: Ed25519PrivateKey
+let privateKey: PrivateKey
+```
+
+## Methods
+
+### `encode(to:)`
+
+``` swift
+public func encode(to encoder: Encoder) throws
 ```
