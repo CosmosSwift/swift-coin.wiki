@@ -10,12 +10,6 @@ public protocol Transaction: ProtocolCodable
 
 ## Requirements
 
-### encoded
-
-``` swift
-var encoded: Data?
-```
-
 ### messages
 
 ``` swift

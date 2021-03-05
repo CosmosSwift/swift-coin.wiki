@@ -6,21 +6,7 @@ public struct DecimalCoin: Codable
 
 ## Inheritance
 
-`Codable`, `ExpressibleByArgument`
-
-## Initializers
-
-### `init?(argument:)`
-
-``` swift
-public init?(argument: String)
-```
-
-### `init?(string:)`
-
-``` swift
-public init?(string: String)
-```
+`Codable`
 
 ## Properties
 

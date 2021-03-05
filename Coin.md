@@ -6,26 +6,14 @@ public struct Coin: Codable
 
 ## Inheritance
 
-`Codable`, `Comparable`, `ExpressibleByArgument`
+`Codable`, `Comparable`
 
 ## Initializers
-
-### `init?(argument:)`
-
-``` swift
-public init?(argument: String)
-```
 
 ### `init(denomination:amount:)`
 
 ``` swift
 public init(denomination: String, amount: UInt)
-```
-
-### `init?(string:)`
-
-``` swift
-public init?(string: String)
 ```
 
 ### `init(from:)`

@@ -73,7 +73,7 @@ public func checkTx(request: RequestCheckTx) -> ResponseCheckTx
 ### `deliverTx(request:)`
 
 ``` swift
-public func deliverTx(request: RequestDeliverTx) -> ResponseDeliverTx
+public func deliverTx(request: RequestDeliverTx<Data>) -> ResponseDeliverTx<Data>
 ```
 
 ### `commit()`

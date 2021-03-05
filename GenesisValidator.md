@@ -13,7 +13,7 @@ public struct GenesisValidator: Codable
 ### `init(address:publicKey:power:name:)`
 
 ``` swift
-public init(address: Address, publicKey: PublicKey, power: Int64, name: String)
+public init(address: Address, publicKey: Ed25519PublicKey, power: Int64, name: String)
 ```
 
 ### `init(from:)`
