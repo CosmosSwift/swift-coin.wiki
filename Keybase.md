@@ -33,7 +33,7 @@ func delete(name: String, passphrase: String, skipPass: Bool) throws
 ### sign(name:​passphrase:​message:​)
 
 ``` swift
-func sign(name: String, passphrase: String, message: Data) throws -> (Data, PublicKey)
+func sign(name: String, passphrase: String, message: Data) throws -> (Data, PublicKeyProtocol)
 ```
 
 ### createMnemonic(name:​language:​password:​algorithm:​)
@@ -57,13 +57,13 @@ func createLedger(name: String, algorithm: SigningAlgorithm, humanReadablePart: 
 ### createOffline(name:​publicKey:​algorithm:​)
 
 ``` swift
-func createOffline(name: String, publicKey: PublicKey, algorithm: SigningAlgorithm) throws -> KeyInfo
+func createOffline(name: String, publicKey: PublicKeyProtocol, algorithm: SigningAlgorithm) throws -> KeyInfo
 ```
 
 ### createMulti(name:​publicKey:​)
 
 ``` swift
-func createMulti(name: String, publicKey: PublicKey) throws -> KeyInfo
+func createMulti(name: String, publicKey: PublicKeyProtocol) throws -> KeyInfo
 ```
 
 ### update(name:​oldPassword:​getNewPassword:​)

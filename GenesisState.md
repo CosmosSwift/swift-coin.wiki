@@ -6,7 +6,7 @@ public struct GenesisState: Codable, AppState
 
 ## Inheritance
 
-[`AppState`](./AppState), `Codable`
+`AppState`, `Codable`
 
 ## Initializers
 

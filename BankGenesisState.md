@@ -6,7 +6,7 @@ public struct BankGenesisState: Codable, AppState
 
 ## Inheritance
 
-[`AppState`](./AppState), `Codable`
+`AppState`, `Codable`
 
 ## Initializers
 

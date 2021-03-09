@@ -6,15 +6,9 @@ public class Configuration: Sealable
 
 ## Inheritance
 
-`Codable`, `Sealable`
+`Sealable`
 
 ## Properties
-
-### `defaultKeyringServiceName`
-
-``` swift
-let defaultKeyringServiceName = "cosmos"
-```
 
 ### `addressVerifier`
 
@@ -64,54 +58,6 @@ var bech32ValidatorPublicKeyPrefix: String
 var bech32ConsensusPublicKeyPrefix: String
 ```
 
-### `keyringServiceName`
-
-``` swift
-var keyringServiceName: String
-```
-
-### `` `default` ``
-
-``` swift
-var `default`: Configuration
-```
-
-### `rootDirectory`
-
-``` swift
-var rootDirectory: String
-```
-
-### `moniker`
-
-``` swift
-var moniker: String
-```
-
-### `genesisFilePath`
-
-``` swift
-var genesisFilePath: String
-```
-
-### `privateValidatorKeyFile`
-
-``` swift
-var privateValidatorKeyFile: String
-```
-
-### `privateValidatorStateFile`
-
-``` swift
-var privateValidatorStateFile: String
-```
-
-### `nodeKeyFilePath`
-
-``` swift
-var nodeKeyFilePath: String
-```
-
 ## Methods
 
 ### `setBech32PrefixForAccount(addressPrefix:publicKeyPrefix:)`
@@ -136,16 +82,4 @@ public static func setBech32PrefixForConsensusNode(addressPrefix: String, public
 
 ``` swift
 public static func seal()
-```
-
-### `writeConfigurationFile(atPath:)`
-
-``` swift
-public func writeConfigurationFile(atPath path: String)
-```
-
-### `set(rootDirectory:)`
-
-``` swift
-public mutating func set(rootDirectory: String)
 ```

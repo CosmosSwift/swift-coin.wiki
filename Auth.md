@@ -21,5 +21,5 @@ public static func anteHandler(accountKeeper: AccountKeeper, supplyKeeper: Suppl
 ### `defaultSignatureVerificationGasConsumer(gasMeter:signatue:publicKey:parameters:)`
 
 ``` swift
-public static func defaultSignatureVerificationGasConsumer(gasMeter: GasMeter, signatue: Data, publicKey: PublicKey, parameters: AuthParameters) throws
+public static func defaultSignatureVerificationGasConsumer(gasMeter: GasMeter, signatue: Data, publicKey: PublicKeyProtocol, parameters: AuthParameters) throws
 ```

@@ -6,7 +6,7 @@ public protocol Transaction: ProtocolCodable
 
 ## Inheritance
 
-[`ProtocolCodable`](./ProtocolCodable)
+`ProtocolCodable`
 
 ## Requirements
 

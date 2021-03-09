@@ -45,7 +45,7 @@ var coins: [Coin]
 ### `publicKey`
 
 ``` swift
-var publicKey: PublicKey?
+var publicKey: PublicKeyProtocol?
 ```
 
 ### `accountNumber`
@@ -83,7 +83,7 @@ public mutating func set(address: AccountAddress) throws
 ### `set(publicKey:)`
 
 ``` swift
-public mutating func set(publicKey: PublicKey) throws
+public mutating func set(publicKey: PublicKeyProtocol) throws
 ```
 
 ### `set(accountNumber:)`

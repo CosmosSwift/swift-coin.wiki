@@ -6,7 +6,7 @@ public protocol Message: ProtocolCodable
 
 ## Inheritance
 
-[`ProtocolCodable`](./ProtocolCodable)
+`ProtocolCodable`
 
 ## Requirements
 

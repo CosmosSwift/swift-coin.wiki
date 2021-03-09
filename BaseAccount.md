@@ -13,7 +13,7 @@ public struct BaseAccount: Account, GenesisAccount
 ### `init(address:coins:publicKey:accountNumber:sequence:)`
 
 ``` swift
-public init(address: AccountAddress, coins: [Coin] = [], publicKey: PublicKey? = nil, accountNumber: UInt64 = 0, sequence: UInt64 = 0)
+public init(address: AccountAddress, coins: [Coin] = [], publicKey: PublicKeyProtocol? = nil, accountNumber: UInt64 = 0, sequence: UInt64 = 0)
 ```
 
 ### `init(from:)`
@@ -45,7 +45,7 @@ var coins: [Coin]
 ### `publicKey`
 
 ``` swift
-var publicKey: PublicKey?
+var publicKey: PublicKeyProtocol?
 ```
 
 ### `accountNumber`
@@ -83,7 +83,7 @@ public mutating func set(address: AccountAddress) throws
 ### `set(publicKey:)`
 
 ``` swift
-public mutating func set(publicKey: PublicKey) throws
+public mutating func set(publicKey: PublicKeyProtocol) throws
 ```
 
 ### `set(accountNumber:)`

@@ -6,7 +6,7 @@ public protocol KeyInfo: ProtocolCodable
 
 ## Inheritance
 
-[`ProtocolCodable`](./ProtocolCodable)
+`ProtocolCodable`
 
 ## Requirements
 
@@ -25,7 +25,7 @@ var name: String
 ### publicKey
 
 ``` swift
-var publicKey: PublicKey
+var publicKey: PublicKeyProtocol
 ```
 
 ### address

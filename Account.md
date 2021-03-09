@@ -6,7 +6,7 @@ public struct Account
 
 ## Inheritance
 
-`Codable`, `CustomStringConvertible`, [`ProtocolCodable`](./ProtocolCodable)
+`Codable`, `CustomStringConvertible`, `ProtocolCodable`
 
 ## Initializers
 
@@ -41,13 +41,13 @@ mutating func set(address: AccountAddress) throws
 ### publicKey
 
 ``` swift
-var publicKey: PublicKey?
+var publicKey: PublicKeyProtocol?
 ```
 
 ### set(publicKey:​)
 
 ``` swift
-mutating func set(publicKey: PublicKey) throws
+mutating func set(publicKey: PublicKeyProtocol) throws
 ```
 
 ### accountNumber
