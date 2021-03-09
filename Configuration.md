@@ -10,6 +10,12 @@ public class Configuration: Sealable
 
 ## Properties
 
+### `defaultKeyringServiceName`
+
+``` swift
+let defaultKeyringServiceName = "cosmos"
+```
+
 ### `addressVerifier`
 
 ``` swift
@@ -56,6 +62,12 @@ var bech32ValidatorPublicKeyPrefix: String
 
 ``` swift
 var bech32ConsensusPublicKeyPrefix: String
+```
+
+### `keyringServiceName`
+
+``` swift
+var keyringServiceName: String
 ```
 
 ## Methods
