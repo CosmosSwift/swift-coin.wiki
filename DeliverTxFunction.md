@@ -1,5 +1,5 @@
 # DeliverTxFunction
 
 ``` swift
-public typealias DeliverTxFunction<Payload> = (_ deliverTxRequest: RequestDeliverTx<Payload>) -> ResponseDeliverTx<Payload>
+public typealias DeliverTxFunction = (_ deliverTxRequest: RequestDeliverTx) -> ResponseDeliverTx
 ```
