@@ -30,12 +30,6 @@ var node: NodeURL = NodeURL(argument: "tcp://localhost:26657")!
 var height: Int = 0
 ```
 
-### `output`
-
-``` swift
-var output: OutputFormat = .text
-```
-
 ### `chainId`
 
 ``` swift
