@@ -19,9 +19,7 @@
   - [Flags.QueryFlags](./Flags_QueryFlags)
   - [Flags.QueryFlags.OutputFormat](./Flags_QueryFlags_OutputFormat)
   - [Flags.TransactionFlags](./Flags_TransactionFlags)
-  - [Flags.TransactionFlags.OutputFormat](./Flags_TransactionFlags_OutputFormat)
   - [Flags.TransactionFlags.BroadcastMode](./Flags_TransactionFlags_BroadcastMode)
-  - [Flags.TransactionFlags.KeyringBackend](./Flags_TransactionFlags_KeyringBackend)
   - [Flags.TransactionFlags.SignMode](./Flags_TransactionFlags_SignMode)
   - [Flags.TransactionFlags.GasLimitPerTransaction](./Flags_TransactionFlags_GasLimitPerTransaction)
   - [Flags.TransactionFlags.AddressOrName](./Flags_TransactionFlags_AddressOrName)
@@ -31,6 +29,7 @@
   - [KeysOptions](./KeysOptions)
   - [KeysCommand](./KeysCommand)
   - [Codec](./Codec)
+  - [KeybaseOptions](./KeybaseOptions)
   - [BIP44Params](./BIP44Params)
   - [Language](./Language)
   - [KeyringBackend](./KeyringBackend)
@@ -87,11 +86,14 @@
   - [Version](./Version)
   - [InMemoryDatabase](./InMemoryDatabase)
   - [PrefixDatabase](./PrefixDatabase)
+  - [JSON](./JSON)
   - [NameServiceKeeper](./NameServiceKeeper)
   - [NameServiceAppModuleBasic](./NameServiceAppModuleBasic)
   - [NameServiceAppModule](./NameServiceAppModule)
   - [GenesisState](./GenesisState)
   - [NameServiceKeys](./NameServiceKeys)
+  - [GenesisValidator](./GenesisValidator)
+  - [GenesisDocument](./GenesisDocument)
   - [AuthAppModuleBasic](./AuthAppModuleBasic)
   - [AuthAppModule](./AuthAppModule)
   - [Auth](./Auth)
@@ -217,6 +219,7 @@
 # Global Typealiases
 
   - [StoreLoader](./StoreLoader)
+  - [KeybaseOption](./KeybaseOption)
   - [MakeApp](./MakeApp)
   - [ExportApp](./ExportApp)
   - [ImmutableTree](./ImmutableTree)
@@ -254,6 +257,7 @@
 # Global Functions
 
   - [paginate(count:​page:​limit:​definitiveLimit:​)](./paginate\(count:page:limit:definitiveLimit:\))
+  - [makeKeyring(appName:​backend:​rootDirectory:​options:​)](./makeKeyring\(appName:backend:rootDirectory:options:\))
   - [chainAnteDecorators(\_:​)](./chainAnteDecorators\(_:\))
   - [formatInvariant(module:​name:​message:​)](./formatInvariant\(module:name:message:\))
   - [tokensToConsensusPower(tokens:​)](./tokensToConsensusPower\(tokens:\))
