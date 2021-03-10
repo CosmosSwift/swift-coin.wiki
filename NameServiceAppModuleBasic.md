@@ -6,7 +6,7 @@ public class NameServiceAppModuleBasic: AppModuleBasic
 
 ## Inheritance
 
-[`AppModuleBasic`](./AppModuleBasic)
+`AppModuleBasic`
 
 ## Initializers
 

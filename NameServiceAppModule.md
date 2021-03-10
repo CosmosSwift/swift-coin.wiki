@@ -6,7 +6,7 @@ public final class NameServiceAppModule: NameServiceAppModuleBasic, AppModule
 
 ## Inheritance
 
-[`NameServiceAppModuleBasic`](./NameServiceAppModuleBasic), [`AppModule`](./AppModule)
+[`NameServiceAppModuleBasic`](./NameServiceAppModuleBasic), `AppModule`
 
 ## Initializers
 

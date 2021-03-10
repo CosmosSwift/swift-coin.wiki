@@ -6,7 +6,7 @@ public final class NameServiceApp: BaseApp, App
 
 ## Inheritance
 
-[`BaseApp`](./BaseApp), [`App`](./App)
+`App`, `BaseApp`
 
 ## Initializers
 
