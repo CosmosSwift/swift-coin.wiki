@@ -2,6 +2,7 @@
 <summary>Types</summary>
 
   - [BuyName](./BuyName)
+  - [BuyNameMessage](./BuyNameMessage)
   - [DeleteName](./DeleteName)
   - [GenesisState](./GenesisState)
   - [GetWhois](./GetWhois)

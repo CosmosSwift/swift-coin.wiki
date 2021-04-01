@@ -4,6 +4,7 @@
   - [NameServiceKeeper](./NameServiceKeeper)
   - [NameServiceAppModuleBasic](./NameServiceAppModuleBasic)
   - [NameServiceAppModule](./NameServiceAppModule)
+  - [BuyNameMessage](./BuyNameMessage)
   - [GenesisState](./GenesisState)
   - [NameServiceKeys](./NameServiceKeys)
   - [BuyName](./BuyName)
