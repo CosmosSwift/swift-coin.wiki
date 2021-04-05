@@ -4,6 +4,7 @@
   - [BuyName](./BuyName)
   - [BuyNameMessage](./BuyNameMessage)
   - [DeleteName](./DeleteName)
+  - [DeleteNameMessage](./DeleteNameMessage)
   - [GenesisState](./GenesisState)
   - [GetWhois](./GetWhois)
   - [KeysOptions](./KeysOptions)
@@ -17,6 +18,7 @@
   - [QueryNameserviceCommand](./QueryNameserviceCommand)
   - [Resolve](./Resolve)
   - [SetName](./SetName)
+  - [SetNameMessage](./SetNameMessage)
   - [TransactionCommand](./TransactionCommand)
   - [TransactionNameserviceCommand](./TransactionNameserviceCommand)
 
