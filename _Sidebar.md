@@ -15,7 +15,7 @@
   - [NameServiceKeys](./NameServiceKeys)
   - [QueryCommand](./QueryCommand)
   - [QueryNameserviceCommand](./QueryNameserviceCommand)
-  - [Resolve](./Resolve)
+  - [ResolveName](./ResolveName)
   - [SetName](./SetName)
   - [TransactionCommand](./TransactionCommand)
   - [TransactionNameserviceCommand](./TransactionNameserviceCommand)
