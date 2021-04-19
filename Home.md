@@ -9,6 +9,7 @@
   - [GenesisState](./GenesisState)
   - [NameServiceKeys](./NameServiceKeys)
   - [SetNameMessage](./SetNameMessage)
+  - [Whois](./Whois)
   - [BuyName](./BuyName)
   - [DeleteName](./DeleteName)
   - [GetWhois](./GetWhois)

@@ -21,5 +21,6 @@
   - [SetNameMessage](./SetNameMessage)
   - [TransactionCommand](./TransactionCommand)
   - [TransactionNameserviceCommand](./TransactionNameserviceCommand)
+  - [Whois](./Whois)
 
 </details>
